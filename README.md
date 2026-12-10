@@ -1,5 +1,17 @@
 # Tractor Smash
 
+<p align="center">
+  <img src="https://img.shields.io/badge/BentleyPlayz-Creator-8B5CF6?style=for-the-badge" alt="BentleyPlayz Creator" />
+  <img src="https://img.shields.io/badge/Stardew%20Valley-1.6-2EA44F?style=for-the-badge" alt="Stardew Valley 1.6" />
+  <img src="https://img.shields.io/badge/SMAPI-4.x-2563EB?style=for-the-badge" alt="SMAPI 4.x" />
+  <img src="https://img.shields.io/github/actions/workflow/status/bentleyplayz59-creator/TractorSmash/build.yml?branch=main&style=for-the-badge&label=build" alt="Build status" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/bentleyplayz59-creator/TractorSmash/releases"><img src="https://img.shields.io/badge/DOWNLOAD-GitHub%20Releases-7C3AED?style=for-the-badge&logo=github" alt="Download releases" /></a>
+  &nbsp; <a href="https://discord.gg/g88sJZpdq9">Discord Support</a>
+</p>
+
 A companion for Pathoschild's [Tractor Mod](https://www.nexusmods.com/stardewvalley/mods/1401). While you ride the tractor, everything in range is smashed without holding a tool: rocks, boulders, meteorites, trees, stumps, logs, twigs, weeds and bushes. Crops in range are watered automatically. Hold a hoe or seeds and Tractor Mod still tills and plants as usual.
 
 It never touches tilled soil (other than watering), placed objects, or chests. Fruit trees, tapped trees and grass are **off** by default.
@@ -56,6 +68,11 @@ build.sh                      local build
 
 `manifest.json` lives next to the project file because Pathoschild.Stardew.ModBuildConfig copies it from there into the build output and ZIP. The compiled DLL is produced by the build and is not committed.
 
-## Before publishing
+## Release notes
 
-Check `UniqueID` in `src/manifest.json` (currently the placeholder `BentleyPlayz.TractorSmash`; `Author` is `BentleyPlayz`). If you change the mod ID or folder name, update the two ZIP paths checked in `build.yml` and `build.sh`.
+The mod ID is `BentleyPlayz.TractorSmash`. Keep the manifest version and project version in sync when preparing future releases. The packaged ZIP must contain one top-level `TractorSmash/` folder.
+
+
+## Support
+
+For help, join the [BentleyPlayz Discord Support Server](https://discord.gg/g88sJZpdq9).
