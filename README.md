@@ -46,7 +46,7 @@ When you mount, the SMAPI log prints what you're riding and whether it was detec
 Every push, pull request, or manual run (Actions → *Build mod* → *Run workflow*) runs `.github/workflows/build.yml`:
 checkout → SMAPI build environment → `dotnet build --configuration Release` → verify the ZIP contains `TractorSmash/TractorSmash.dll` and `manifest.json` → upload.
 
-Download the ZIP from the run page: **Actions → the run → Artifacts** (named `TractorSmash-mod`).
+Download the installable ZIP from the [GitHub Releases page](https://github.com/bentleyplayz59-creator/TractorSmash/releases). Choose the latest release asset named `TractorSmash.x.x.x.zip`.
 
 ### Locally
 
